@@ -1,1 +1,2 @@
 Another file (file2)
+Update 1 in file2
